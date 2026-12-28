@@ -1,6 +1,10 @@
 steps:
-  - name: smoke
+  - name: validate
     image: alpine:3.20
     commands:
-      - echo "local CI smoke ok"
-      - ls -la
+      - test -f index.html && test -f README.md && test -f LICENSE
+      - grep -q '<!DOCTYPE html>' index.html
+      - grep -q 'lang="id"' index.html
+      - grep -q '<title>' index.html
+      - grep -q '<main>' index.html
+      - echo "validasi dasar HTML ok"
