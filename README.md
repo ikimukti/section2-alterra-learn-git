@@ -6,18 +6,25 @@ Latihan dasar manajemen versi dan branch dengan Git (konteks kelas Alterra Acade
 
 Repo latihan tahun 2022, bukan aplikasi aktif. Isi halaman adalah catatan hasil eksperimen branch/merge.
 
+## Branch
+
+| Branch | Isi | Status |
+| --- | --- | --- |
+| `main` | Hasil akhir latihan, branch kanonis dan target PR | Aktif sebagai arsip |
+| `developer` | Branch eksperimen latihan 2022, sudah di-merge ke `main` lewat PR #1 | Historis, jangan dikembangkan lagi |
+
 ## Isi
 
 - `index.html` — halaman statis hasil latihan branch.
-- `.woodpecker.yaml` — CI lokal (validasi dasar HTML).
-- `AGENTS.md`, `CONTRIBUTING.md`, `.github/ISSUE_TEMPLATE/` — tata kelola kontribusi dan issue.
+- `.woodpecker.yaml` — validasi dasar HTML untuk CI Woodpecker ci.dijoki.in (pipeline belum terbukti jalan; sampai terbukti, jalankan perintah validasinya secara manual).
+- `AGENTS.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `.github/ISSUE_TEMPLATE/`, `.github/pull_request_template.md`, `.github/CODEOWNERS` — tata kelola kontribusi, issue, dan keamanan.
 
 ## Cara menjalankan
 
-Buka `index.html` langsung di browser, atau server statis lokal:
+Buka `index.html` langsung di browser, atau server statis lokal (hanya bind ke localhost):
 
 ```sh
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 # lalu buka http://localhost:8000
 ```
 

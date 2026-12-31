@@ -4,6 +4,15 @@
 !.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+.npmrc
+credentials.json
+.aws/
 
 # Editor & sistem operasi
 .DS_Store
