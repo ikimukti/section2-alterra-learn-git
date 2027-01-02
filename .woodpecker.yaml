@@ -1,3 +1,6 @@
+when:
+  event: [push, pull_request]
+
 steps:
   - name: validate
     image: alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
@@ -14,4 +17,6 @@ steps:
       - grep -q '<h1>' index.html
       - grep -q '</html>' index.html
       - 'test -z "$(find . -path ./.git -prune -o -type f \( -name "*.pem" -o -name "*.key" -o -name "*.p12" -o -name "*.pfx" -o -name "id_rsa*" -o -name "id_ed25519*" -o -name ".npmrc" -o -name "credentials.json" -o -name ".env" \) -print)"'
+      - grep -q "@sha256:" .woodpecker.yaml && echo "image CI terpin digest ok"
+      - test ! -d .github/workflows && echo "tanpa workflow GitHub Actions ok"
       - echo "validasi dasar HTML ok"
