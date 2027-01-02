@@ -31,3 +31,11 @@ python3 -m http.server 8000 --bind 127.0.0.1
 ## Lisensi
 
 GPL-3.0, lihat [LICENSE](LICENSE).
+
+## Status arsip
+
+Status interim: repo latihan 2022 yang dipertahankan publik sebagai
+arsip belajar (`main` kanonis, `developer` historis). Wiki dan Projects
+GitHub dimatikan pada gelombang audit 2027-01-02 karena tidak
+terdokumentasi/tidak dipakai; menghidupkannya lagi atau mengarsipkan
+repo di GitHub adalah keputusan pemilik (issue #8/#17).
